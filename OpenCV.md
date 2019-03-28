@@ -29,7 +29,7 @@ int main(int argc, char** argv)
 * `cv::VideoCapture src(0)` takes video input from 0 and stores its reference in src. 0 refers to the default camera on the device, normally a webcam. Use src("path_to_file") to take input from a saved file.
 * `cv::Mat frame`. Mat is an OpenCV data type used to store a single image. For more information on Mat, visit [Mat - The Basic Image Container](https://docs.opencv.org/2.4.13.7/doc/tutorials/core/mat_the_basic_image_container/mat_the_basic_image_container.html).
 * `src.read(frame)` stores the current frame, taken from the video input src, and stores it in the variable frame. read() return true if src is taking video input, false if not.
-* `imshow("Window", frame)` displays frame in a pop-up window. The parameter "Window" is used to differentiate different windows. Options for editing the display window can be found at [User Interface](https://docs.opencv.org/2.4/modules/highgui/doc/user_interface.html?highlight=namedwindow).
+* `imshow("Window", frame)` displays frame in a pop-up window. The parameter "Window" is just the name of the window and is used to differentiate different windows. Options for editing the display window can be found at [User Interface](https://docs.opencv.org/2.4/modules/highgui/doc/user_interface.html?highlight=namedwindow).
 * `cv::waitKey(30)`. Delay, measured in milliseconds.
 
 
