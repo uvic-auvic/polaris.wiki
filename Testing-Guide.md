@@ -41,4 +41,6 @@ int main(int argc, char** argv)
 }
 ```
 
-# 
+# Writing Tests
+
+For now please refer to the gtest documentation, this is available here: https://github.com/google/googletest
