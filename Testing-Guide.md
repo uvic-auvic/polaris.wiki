@@ -13,7 +13,7 @@ if(TARGET ${PROJECT_NAME}-test)
 endif()
 ```
 
-# Setting Up Required Files
+## Setting Up Required Files
 As seen in the CMakeLists.txt addition, we're referencing a _test\_test.cpp_ file in the _test_ directory. The directory test and the file within will need to be created to get catkin to not complain about them not existing. Follow the following for how your new test directory should be structured
 
 ```
