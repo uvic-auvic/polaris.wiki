@@ -1,6 +1,8 @@
-# Configuring Package for Tests
+# Unit Testing Getting Started
+Existing packages can be configured for tests by adding the following this guide.
 
-Existing packages can be configured for tests by adding the following to the end of the package's CMakeLists.txt file.
+## Configuring Build System
+To configure the build via. _catkin\_make_ append the following cmake code to the end of the package's CMakeLists.txt file.
 
 ```
 catkin_add_gtest(${PROJECT_NAME}-test test/test_tests.cpp)
@@ -11,6 +13,7 @@ if(TARGET ${PROJECT_NAME}-test)
 endif()
 ```
 
+# Setting Up Required Files
 As seen in the CMakeLists.txt addition, we're referencing a _test\_test.cpp_ file in the _test_ directory. The directory test and the file within will need to be created to get catkin to not complain about them not existing. Follow the following for how your new test directory should be structured
 
 ```
@@ -23,7 +26,8 @@ polaris/ros/src/
    └- CMakeLists.txt
 ```
 
-The following needs to be placed in the _test\_tests.cpp_ file.
+## Basic Test Source Requirements
+The following c++ code needs to be placed in the _test\_tests.cpp_ file.
 
 ```
 #include <ros/ros.h> // (if the tests need ROS)
